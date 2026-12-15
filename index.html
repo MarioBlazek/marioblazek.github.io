@@ -1,48 +1,178 @@
-<!DOCTYPE HTML>
-<html>
-	<head>
-		<title>Mario Bla&#382;ek</title>
-		<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<meta name="google-site-verification" content="NBwZp-FnBRedDaFgeyKQ_hk07ZuLgSgFEWcoQp8mZkQ" />
-		<!--[if lte IE 8]><script src="assets/js/ie/html5shiv.js"></script><![endif]-->
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<link rel="shortcut icon" type="image/png" href="assets/images/favicon.png"/>
-		<!--[if lte IE 8]><link rel="stylesheet" href="assets/css/ie8.css" /><![endif]-->
-		<!--[if lte IE 9]><link rel="stylesheet" href="assets/css/ie9.css" /><![endif]-->
-<script>
-  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mario Blažek · Backend engineer, Zagreb</title>
+  <meta name="description" content="Mario Blažek: CTO at Four of Them, PHP and Symfony backend engineer, workshop speaker and organiser of the ZgPHP meetups in Zagreb.">
+  <meta name="google-site-verification" content="NBwZp-FnBRedDaFgeyKQ_hk07ZuLgSgFEWcoQp8mZkQ">
+  <link rel="canonical" href="https://marioblazek.dev/">
 
-  ga('create', 'UA-89384096-1', 'auto');
-  ga('send', 'pageview');
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://marioblazek.dev/">
+  <meta property="og:title" content="Mario Blažek · Backend engineer, Zagreb">
+  <meta property="og:description" content="I build backends in PHP and Symfony, and the teams that run them.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@phpanarchist">
 
-</script>
-	</head>
-	<body class="loading">
-		<div id="wrapper">
-			<div id="main">
-				<header id="header">
-					<h1>Mario Blažek</h1>
-					<p>Web Developer</p>
-					<nav>
-						<ul>
-							<li><a href="https://twitter.com/phpanarchist" class="icon fa-twitter"><span class="label">Twitter</span></a></li>
-							<li><a href="https://www.facebook.com/blazekmario" class="icon fa-facebook"><span class="label">Facebook</span></a></li>
-							<li><a href="https://github.com/marioblazek" class="icon fa-github"><span class="label">Github</span></a></li>
-							<li><a href="mailto:blazek.mario@gmail.com" class="icon fa-envelope-o"><span class="label">Email</span></a></li>
-						</ul>
-					</nav>
-				</header>
-			</div>
-		</div>
-		<!--[if lte IE 8]><script src="assets/js/ie/respond.min.js"></script><![endif]-->
-		<script>
-			window.onload = function() { document.body.className = ''; }
-			window.ontouchmove = function() { return false; }
-			window.onorientationchange = function() { document.body.scrollTop = 0; }
-		</script>
-	</body>
+  <meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121214" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/images/favicon.png" type="image/png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="container">
+    <header class="site-header">
+      <a class="wordmark" href="#top">Mario Blažek</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#now">Now</a></li>
+          <li><a href="#talks">Talks</a></li>
+          <li><a href="#open-source">Open source</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+  </div>
+
+  <main id="main">
+    <div class="container">
+      <section id="top" class="hero">
+        <p class="mono-label">Backend engineer · Zagreb, Croatia</p>
+        <h1>I build backends in PHP and Symfony, and the teams that run them.</h1>
+        <p>CTO at Four of Them. I lead engineering teams, consult on DevOps and infrastructure, teach Symfony at conferences and universities, and organise the ZgPHP meetups in Zagreb.</p>
+        <div class="buttons">
+          <a class="button button--solid" href="#contact">Get in touch</a>
+          <a class="button button--outline" href="#talks">Talks &amp; workshops</a>
+        </div>
+      </section>
+
+      <dl class="glance" aria-label="At a glance">
+        <div><dt class="mono-label">Role</dt><dd>CTO, Four of Them</dd></div>
+        <div><dt class="mono-label">Stack</dt><dd>PHP, Symfony, Docker, FrankenPHP</dd></div>
+        <div><dt class="mono-label">Consulting</dt><dd>DevOps &amp; infrastructure</dd></div>
+        <div><dt class="mono-label">Community</dt><dd>Organiser, ZgPHP meetups</dd></div>
+      </dl>
+
+      <section id="now" class="now" aria-labelledby="now-title">
+        <div class="now-head">
+          <h2 id="now-title">Now</h2>
+          <p>Updated December 2026</p>
+        </div>
+        <ol>
+          <li>Leading engineering at Four of Them: architecture, hiring and how the team ships.</li>
+          <li>Helping companies with DevOps, infrastructure and hosting.</li>
+          <li>Teaching AI in Symfony apps: agents, tool calling and prompt-injection defence.</li>
+        </ol>
+      </section>
+
+      <section id="talks" class="section" aria-labelledby="talks-title">
+        <div class="section-head">
+          <h2 id="talks-title">Talks &amp; workshops</h2>
+          <a href="https://github.com/MarioBlazek">All workshop code on GitHub ↗</a>
+        </div>
+        <ul>
+          <li>
+            <a class="talk" href="https://github.com/MarioBlazek/websummercamp2026-symfony-ai">
+              <span class="talk-year">2026</span>
+              <span class="talk-body">
+                <span class="talk-title">AI-powered Symfony: streaming chatbots, tool-calling agents and prompt-injection defence</span>
+                <span class="talk-venue">Web Summer Camp</span>
+              </span>
+              <span class="tag">Workshop</span>
+            </a>
+          </li>
+          <li>
+            <a class="talk" href="https://github.com/MarioBlazek/foi2025-symfony-ai">
+              <span class="talk-year">2025</span>
+              <span class="talk-body">
+                <span class="talk-title">Building constrained AI agents with the Symfony AI Bundle</span>
+                <span class="talk-venue">FOI, Faculty of Organization and Informatics, University of Zagreb</span>
+              </span>
+              <span class="tag">Workshop</span>
+            </a>
+          </li>
+          <li>
+            <a class="talk" href="https://github.com/MarioBlazek/websummercamp2025-frankenphp">
+              <span class="talk-year">2025</span>
+              <span class="talk-body">
+                <span class="talk-title">Migrating to FrankenPHP: async workers and real-time updates with Mercure</span>
+                <span class="talk-venue">Web Summer Camp</span>
+              </span>
+              <span class="tag">Workshop</span>
+            </a>
+          </li>
+          <li>
+            <a class="talk" href="https://github.com/MarioBlazek/docker-workshop">
+              <span class="talk-year">2022</span>
+              <span class="talk-body">
+                <span class="talk-title">Docker workshop</span>
+                <span class="talk-venue">[Where it was held]</span>
+              </span>
+              <span class="tag">Workshop</span>
+            </a>
+          </li>
+          <li>
+            <a class="talk" href="https://github.com/MarioBlazek/caching-psrs-in-netgen-stack">
+              <span class="talk-year">2021</span>
+              <span class="talk-body">
+                <span class="talk-title">Caching PSRs in the Netgen stack</span>
+                <span class="talk-venue">Netgen internal workshop</span>
+              </span>
+              <span class="tag">Workshop</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section id="open-source" class="section" aria-labelledby="oss-title">
+        <div class="section-head">
+          <h2 id="oss-title">Open source</h2>
+        </div>
+        <div class="repos">
+          <a class="repo" href="https://github.com/MarioBlazek/road-to-symfony-certification">
+            <span class="repo-name">road-to-symfony-certification</span>
+            <span class="repo-desc">A study guide that helps you prepare for the Symfony certification exam.</span>
+            <span class="repo-meta">PHP · 30 stars</span>
+          </a>
+          <a class="repo" href="https://github.com/MarioBlazek/twig-byte-units-extension">
+            <span class="repo-name">twig-byte-units-extension</span>
+            <span class="repo-desc">Twig filters that format units of information, such as file sizes, using the ByteUnits library.</span>
+            <span class="repo-meta">PHP · Twig</span>
+          </a>
+          <a class="repo" href="https://github.com/MarioBlazek/mailtrap-api-php-sdk">
+            <span class="repo-name">mailtrap-api-php-sdk</span>
+            <span class="repo-desc">A PHP SDK for the Mailtrap email API.</span>
+            <span class="repo-meta">PHP · SDK</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 id="contact-title">Need help with your backend, your team or your next workshop?</h2>
+        <div class="buttons">
+          <a class="button button--accent" href="mailto:blazek.mario@gmail.com">Email me</a>
+          <a class="button" href="https://www.linkedin.com/in/blazekmario/">LinkedIn ↗</a>
+        </div>
+        <footer class="site-footer">
+          <span>© 2026 Mario Blažek · Zagreb</span>
+          <ul>
+            <li><a href="https://github.com/MarioBlazek">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/blazekmario/">LinkedIn</a></li>
+            <li><a href="https://x.com/phpanarchist">X @phpanarchist</a></li>
+          </ul>
+        </footer>
+      </div>
+    </section>
+  </main>
+</body>
 </html>
